@@ -1,29 +1,30 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vybase/.github/main/banner.png" alt="Vybase: the backend for apps built with AI" width="100%">
+  <a href="https://vybase.in/"><img src="https://raw.githubusercontent.com/vybase/.github/main/vybase-icon.png" width="80" height="80" alt="Vybase"></a>
+</p>
+<p align="center">
+  <a href="https://vybase.in/">Website</a> · <a href="https://docs.vybase.in/">Documentation</a> · <a href="https://console.vybase.in/">Console</a> · <a href="https://status.vybase.in/">Status</a>
 </p>
 
-**Vybase by Zyvraon** is the backend and hosting platform for apps built with AI: sign-in, hosting, database, storage,
-functions, email, push and Android apps in one place, with SDKs, a CLI and an MCP server so your AI coding tool can set
-it up for you. A Supabase / Firebase alternative from India, with a free plan.
+# Vybase
 
-**Website: https://vybase.zyvraone.site** · Console: https://console.zyvraone.site · Docs for AI: https://vybase.zyvraone.site/llms.txt
+Vybase brings authentication, databases, storage and hosting into one project. Start in the [Console](https://console.vybase.in/), connect your app with an SDK, or use the CLI from your editor.
 
-- **Sign-in**: email and password, email codes, Google with zero setup, WhatsApp and SMS codes, GitHub, Microsoft, Facebook, Discord, passkeys, guest sign-in, two-step sign-in
-- **Hosting**: `npx vybase deploy`, GitHub deploys with preview links, server-rendered sites (Next.js, Nuxt, SvelteKit, Astro, Remix), instant rollback, your own domain with HTTPS
-- **Database**: realtime documents and SQL, rules, search, offline mode, backups, Time Machine, branches
-- **Storage**: files with automatic image resizing and an S3-compatible API
-- **Functions**: serverless functions with cron in any time zone
-- **Email and push**: send from your own domain; web, Android and in-app push
-- **Android**: turn a site into a signed APK/AAB in one click
-- **MCP**: [`@vybase/mcp`](https://github.com/vybase/mcp), 50+ tools for Claude, ChatGPT, Cursor and VS Code
+## Choose a starting point
 
-### Start
+| Repository | What you can do |
+| --- | --- |
+| [Vybase CLI](https://github.com/vybase/cli) | Create projects, configure local environment variables and deploy a site from the terminal. |
+| [Vybase MCP](https://github.com/vybase/mcp) | Connect an AI coding assistant to Vybase projects using the Model Context Protocol. |
+| [Vybase for JavaScript and TypeScript](https://github.com/vybase/vybase-js) | Sign users in, manage sessions and listen for authentication changes in your app. |
+| [Vybase for Flutter and Dart](https://github.com/vybase/vybase-flutter) | Add sign-in and session management to a Flutter app. |
+| [Vybase for Python](https://github.com/vybase/vybase-python) | Verify access tokens and manage users from your backend. Keep secret keys on the server. |
 
-```bash
-npm i @vybase/js        # JavaScript / TypeScript
-flutter pub add vybase  # Flutter
-pip install vybase      # Python
-npx vybase deploy       # put a site live
-```
+## Build and deploy
 
-Made in India by [Zyvraon](https://vybase.zyvraone.site/zyvraon/), founded by [Hamza Ali](https://vybase.zyvraone.site/founder/).
+- [Build your first app](https://docs.vybase.in/first-app/) and [choose the right API key](https://docs.vybase.in/keys/).
+- [Deploy from GitHub](https://docs.vybase.in/hosting/) or [connect your own server](https://connect.vybase.in/).
+- [Open Workspace](https://workspace.vybase.in/) to manage custom-domain mailboxes.
+
+For coding assistants, see [llms.txt](https://vybase.in/llms.txt) and the [OpenAPI specification](https://docs.vybase.in/openapi.json).
+
+Built in India by [Zyvraon](https://vybase.in/zyvraon/), founded by [Hamza Ali](https://vybase.in/founder/).
