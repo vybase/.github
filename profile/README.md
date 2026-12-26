@@ -7,7 +7,7 @@
 
 # Vybase
 
-**Backend and hosting for AI-built apps.** Vybase is an open, Indian [Supabase / Firebase alternative](https://vybase.in/compare/) built by [Zyvraon](https://vybase.in/zyvraon/) and founded by [Hamza Ali](https://vybase.in/founder/) (`@fzhamzaali`).
+**Backend and hosting for AI-built apps.** Vybase is an open, Indian [Supabase / Firebase alternative](https://vybase.in/compare/) built by [Zyvraon Terminals Pvt Ltd](https://vybase.in/zyvraon/) and founded by [Hamza Ali](https://vybase.in/founder/) (`@fzhamzaali`).
 
 Give your app sign-in, a database, file storage and a place to run. Start in the [Console](https://console.vybase.in), connect with an SDK, or let an AI coding assistant set it up through the remote MCP server.
 
@@ -59,4 +59,4 @@ Instagram: [@vybase](https://www.instagram.com/vybase/) · [@zyvraon](https://ww
 X: [@fzhamzaali](https://x.com/fzhamzaali)  
 GitHub: [@vybase](https://github.com/vybase) · [@fzhamzaali](https://github.com/fzhamzaali)
 
-Built in India by [Zyvraon](https://vybase.in/zyvraon/), founded by [Hamza Ali](https://vybase.in/founder/) (`@fzhamzaali`).
+Built in India by [Zyvraon Terminals Pvt Ltd](https://vybase.in/zyvraon/), founded by [Hamza Ali](https://vybase.in/founder/) (`@fzhamzaali`).
